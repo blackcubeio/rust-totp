@@ -1,0 +1,26 @@
+[package]
+name = "blackcube-totp"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.94"
+description = "Blackcube TOTP: time-based one-time passwords of RFC 6238, with named keys and key derivation. The same key, the same settings and the same timestamp give the same code as blackcube/totp."
+authors = ["Philippe Gaultier <philippe@blackcube.io>"]
+license = "BSD-3-Clause"
+homepage = "https://github.com/blackcubeio/rust-totp"
+repository = "https://github.com/blackcubeio/rust-totp"
+readme = "README.md"
+keywords = ["totp", "otp", "rfc6238", "authentication", "blackcube"]
+categories = ["authentication", "cryptography"]
+include = ["src/**", "tests/*.rs", "docs/**", "llm-doc/**", "README.md", "CHANGELOG.md", "LICENSE.md"]
+
+[dependencies]
+data-encoding = "2.11"
+hmac = "0.12"
+rand = "0.10"
+sha1 = "0.10"
+sha2 = "0.10"
+subtle = "2"
+
+[lints.clippy]
+# Signature Blackcube : comparaison explicite (`x == false`), jamais `!x`.
+bool_comparison = "allow"
