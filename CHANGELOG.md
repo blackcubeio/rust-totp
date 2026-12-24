@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-24
+
 The port of `blackcube/totp` 3.0.0.
 
 - `Totp`: `generate`, `validate`, `generate_key`; the common key and named keys (`set_key`); a key derived for one
